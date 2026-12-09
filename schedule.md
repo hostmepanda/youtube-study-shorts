@@ -434,6 +434,8 @@ All times: **ET** = US Eastern, **HEL** = Helsinki (EEST, UTC+3 in summer / EET,
 | 2026-12-02 | 12:00 | 19:00 | classic parable | What if progress just... stopped? | [link](https://youtube.com/watch?v=jAD6ebsX7rE) | [yaml](formats/parable-classic/configs/archive/classic_20261122_174729.yaml) |
 | 2026-12-02 | 18:00 | 01:00+1 | animal parable | He only spoke when someone whispered first. | [link](https://youtube.com/watch?v=Uwl6bTM9Wuo) | [yaml](formats/parable-animal/configs/archive/animal_20261122_174727.yaml) |
 | 2026-11-30 | 20:30 | 03:30+1 | series-cup | Éxito does NOT mean exit | The Cup Hears (Spanish) | [link](https://youtube.com/watch?v=rEQ3T0Ceo9E) | [yaml](formats/series-cup/configs/archive/cup_003.yaml) |
+| 2026-12-07 | 20:30 | 03:30+1 | series-cup | Librairie does NOT mean library | The Cup Hears (French… | [link](https://youtube.com/watch?v=_szCcfOnrzw) | [yaml](formats/series-cup/configs/archive/cup_004.yaml) |
+| 2026-12-09 | 20:30 | 03:30+1 | series-cup | Puxe does NOT mean push | The Cup Hears (Portuguese) | [link](https://youtube.com/watch?v=NHff7CqD0MU) | [yaml](formats/series-cup/configs/archive/cup_005.yaml) |
 ## Notes
 
 - Jun 30 videos published immediately — scheduled time was in the past at upload
