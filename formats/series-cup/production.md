@@ -4,7 +4,7 @@
 
 Upload: `python3 upload_queue.py series-cup <YYYY-MM-DD>` (no playlist). Yaml lifecycle as everywhere else; title pattern `X does NOT mean Y | The Cup Hears (Language)`, category 27, tags in the learned language (never "learn english").
 
-Episodes so far: 001 Italian, 002 Italian (Sono caldo), 003 Spanish (Éxito ≠ exit), 004 French (Librairie ≠ library), 005 Portuguese (Puxe ≠ push).
+Episodes so far: 001 Italian, 002 Italian (Sono caldo), 003 Spanish (Éxito ≠ exit), 004 French (Librairie ≠ library), 005 Portuguese (Puxe ≠ push), 006 French (Blessé ≠ blessed; hospital waiting room, blue URGENCES sign, wheelchair + crutches as set dressing).
 
 Scripts for the whole pipeline are in `tools/` (copies of the lab scripts from `~/qwen-edit-lab/cup/<lang>/`; they use those lab paths, copy and adapt per episode). Premiss key comes from the environment (`PREMISS_API_KEY`, wooden-roll `.env`), never write it into files.
 
@@ -16,7 +16,8 @@ Scripts for the whole pipeline are in `tools/` (copies of the lab scripts from `
 4. **English translation under every foreign line.** A viewer who doesn't know the language can't get the joke from the cups alone. Each foreign-language subtitle gets a second line with the English translation: ASS `\N{\fs72\i1\c&HE6E6E6&}translation` (`TR` dict in `build_cup.py`). Narrator lines are already English and need none. The closing card shows `phrase = meaning` pairs.
 5. **Reading pauses.** A subtitle with a translation needs time to be read: add extra silence after each such line (`EXTRA` in `stitch.py`: ~0.8 s after the first lines, 0.6 after the correction line, 0.3 after the short ones) and extend that subtitle's `endSeconds` by the same amount so it stays on screen. Resulting length ≈ 41 s, fine for a Short.
 6. **Hook text** on the first shot must be the episode's own (`hookText` in `build_cup.py`); don't leave the previous episode's hook in the template. Keep the subtitle band clear of the cups on the zoomed shots (adjust `ZP`). On wide shots where the cups sit low, move that line above them with `{\an5\pos(540,900)}` (and the closing card to y≈680); check frames of every shot before sending.
-7. **Preview before upload**, as a CRF 25 copy (SendUserFile limit 30 MiB), and upload only after the user's OK and a date/slot. Don't delete the mp4 until the user asks.
+7. **French typography:** put a no-break space (U+00A0) before `?` and `!` in French subtitles (otherwise the mark wraps onto its own line); use the same string in the `TR` keys.
+8. **Preview before upload**, as a CRF 25 copy (SendUserFile limit 30 MiB), and upload only after the user's OK and a date/slot. Don't delete the mp4 until the user asks.
 
 ## Pipeline
 
