@@ -4,7 +4,7 @@
 
 Upload: `python3 upload_queue.py series-cup <YYYY-MM-DD>` (no playlist). Yaml lifecycle as everywhere else; title pattern `X does NOT mean Y | The Cup Hears (Language)`, category 27, tags in the learned language (never "learn english").
 
-Episodes so far: 001 Italian, 002 Italian (Sono caldo), 003 Spanish (Éxito ≠ exit), 004 French (Librairie ≠ library), 005 Portuguese (Puxe ≠ push), 006 French (Blessé ≠ blessed; hospital waiting room, blue URGENCES sign, wheelchair + crutches as set dressing).
+Episodes so far: 001 Italian, 002 Italian (Sono caldo), 003 Spanish (Éxito ≠ exit), 004 French (Librairie ≠ library), 005 Portuguese (Puxe ≠ push), 006 French (Blessé ≠ blessed; hospital waiting room, blue URGENCES sign, wheelchair + crutches as set dressing), 007 German (Gift ≠ gift; supermarket shelf between detergents and insecticides, yellow hanging sign with ☠ GIFT).
 
 Scripts for the whole pipeline are in `tools/` (copies of the lab scripts from `~/qwen-edit-lab/cup/<lang>/`; they use those lab paths, copy and adapt per episode). Premiss key comes from the environment (`PREMISS_API_KEY`, wooden-roll `.env`), never write it into files.
 
@@ -27,6 +27,9 @@ Scripts for the whole pipeline are in `tools/` (copies of the lab scripts from `
 3. **Voices:** `vo_kokoro.py` (native/learner and the card in the target language: `e` es, `i` it, `f` fr, `a` en; voices em_alex, am_michael, af_heart, if_sara, ff_siwis) + `vo_premiss.py` (narrator) → `stitch.py` (−20 LUFS, GAP 0.5, HOLD 2.0, `EXTRA` reading pauses) → `vo_full.wav`, `vo_tl.json`.
 4. **Build:** `python3.11 build_cup.py <tag>` (Ken Burns backgrounds, xfades, yaml with subtitles/hook/outro) then `node src/pipeline.js <yaml>` in wooden-roll with `PATH=/opt/homebrew/opt/ffmpeg-full/bin:$PATH`.
 5. **Metadata + upload:** yaml `youtube:` block in `formats/series-cup/configs/waiting_upload/cup_NNN.yaml`, mp4 to `output/videos/cup_NNN.mp4`, then `upload_queue.py series-cup <date>`.
+
+## German
+Kokoro has no German voices. Ep. 7 used macOS `say` (Eddy = learner, Anna = native; `say -o x.aiff`, then ffmpeg to 24 kHz mono) for German lines and Kokoro `af_heart` for the English words on the closing card; narrator stays Premiss `thomas`. Script: `~/qwen-edit-lab/cup/de7/vo_kokoro.py`. Sign overlay with a skull: `Apple Symbols.ttf` (☠) next to Arial Bold text (`de7/ov.py`).
 
 ## System notes
 - `python3` is a shell alias to Homebrew 3.11; background jobs and subprocesses fall back to system 3.9 (no yaml) → use `sys.executable` or `/opt/homebrew/opt/python@3.11/bin/python3.11`.

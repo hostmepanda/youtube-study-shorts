@@ -437,6 +437,7 @@ All times: **ET** = US Eastern, **HEL** = Helsinki (EEST, UTC+3 in summer / EET,
 | 2026-12-07 | 20:30 | 03:30+1 | series-cup | Librairie does NOT mean library | The Cup Hears (French… | [link](https://youtube.com/watch?v=_szCcfOnrzw) | [yaml](formats/series-cup/configs/archive/cup_004.yaml) |
 | 2026-12-09 | 20:30 | 03:30+1 | series-cup | Puxe does NOT mean push | The Cup Hears (Portuguese) | [link](https://youtube.com/watch?v=NHff7CqD0MU) | [yaml](formats/series-cup/configs/archive/cup_005.yaml) |
 | 2026-12-11 | 20:30 | 03:30+1 | series-cup | Blessé does NOT mean blessed | The Cup Hears (French) | [link](https://youtube.com/watch?v=vNnTPLGebos) | [yaml](formats/series-cup/configs/archive/cup_006.yaml) |
+| 2026-12-13 | 20:30 | 03:30+1 | series-cup | Gift does NOT mean gift | The Cup Hears (German) | [link](https://youtube.com/watch?v=k-OL7cxwa-w) | [yaml](formats/series-cup/configs/archive/cup_007.yaml) |
 ## Notes
 
 - Jun 30 videos published immediately — scheduled time was in the past at upload
